@@ -1,0 +1,813 @@
+{
+ "transitions": [
+  {
+   "from": 2011,
+   "to": 2016,
+   "persons": 25363538,
+   "changed_seat": 3248204,
+   "changed_pct": 12.8,
+   "moved": 2782167,
+   "moved_pct": 11.0,
+   "moved_by_state": {
+    "ACT": 4.9,
+    "NSW": 17.7,
+    "NT": 0.5,
+    "QLD": 0.1,
+    "SA": 4.3,
+    "TAS": 0.2,
+    "VIC": 12.0,
+    "WA": 17.6
+   },
+   "by_state": {
+    "ACT": {
+     "persons": 454047,
+     "changed_pct": 56.3
+    },
+    "NSW": {
+     "persons": 8060335,
+     "changed_pct": 20.6
+    },
+    "NT": {
+     "persons": 231254,
+     "changed_pct": 0.5
+    },
+    "QLD": {
+     "persons": 5139262,
+     "changed_pct": 0.1
+    },
+    "SA": {
+     "persons": 1777760,
+     "changed_pct": 4.3
+    },
+    "TAS": {
+     "persons": 555458,
+     "changed_pct": 0.2
+    },
+    "VIC": {
+     "persons": 6494200,
+     "changed_pct": 12.0
+    },
+    "WA": {
+     "persons": 2651222,
+     "changed_pct": 17.6
+    }
+   },
+   "abolished": [
+    "Charlton (NSW)",
+    "Fraser (ACT)",
+    "Throsby (NSW)"
+   ],
+   "created": [
+    "Burt (WA)",
+    "Fenner (ACT)",
+    "Whitlam (NSW)"
+   ],
+   "abolished_where": [
+    {
+     "seat": "Charlton",
+     "state": "NSW",
+     "persons": 156118,
+     "parts": [
+      {
+       "seat": "Hunter",
+       "persons": 90907,
+       "pct": 58.2
+      },
+      {
+       "seat": "Newcastle",
+       "persons": 40266,
+       "pct": 25.8
+      },
+      {
+       "seat": "Shortland",
+       "persons": 24945,
+       "pct": 16.0
+      }
+     ]
+    },
+    {
+     "seat": "Fraser",
+     "state": "ACT",
+     "persons": 255564,
+     "parts": [
+      {
+       "seat": "Fenner",
+       "persons": 233332,
+       "pct": 91.3
+      },
+      {
+       "seat": "Canberra",
+       "persons": 22232,
+       "pct": 8.7
+      }
+     ]
+    },
+    {
+     "seat": "Throsby",
+     "state": "NSW",
+     "persons": 154629,
+     "parts": [
+      {
+       "seat": "Whitlam",
+       "persons": 141798,
+       "pct": 91.7
+      },
+      {
+       "seat": "Cunningham",
+       "persons": 12075,
+       "pct": 7.8
+      }
+     ]
+    }
+   ],
+   "created_from": [
+    {
+     "seat": "Burt",
+     "state": "WA",
+     "persons": 188351,
+     "parts": [
+      {
+       "seat": "Canning",
+       "persons": 81710,
+       "pct": 43.4
+      },
+      {
+       "seat": "Hasluck",
+       "persons": 66673,
+       "pct": 35.4
+      },
+      {
+       "seat": "Tangney",
+       "persons": 34463,
+       "pct": 18.3
+      },
+      {
+       "seat": "Swan",
+       "persons": 5505,
+       "pct": 2.9
+      }
+     ]
+    },
+    {
+     "seat": "Fenner",
+     "state": "ACT",
+     "persons": 233332,
+     "parts": [
+      {
+       "seat": "Fraser",
+       "persons": 233332,
+       "pct": 100.0
+      }
+     ]
+    },
+    {
+     "seat": "Whitlam",
+     "state": "NSW",
+     "persons": 168121,
+     "parts": [
+      {
+       "seat": "Throsby",
+       "persons": 141798,
+       "pct": 84.3
+      },
+      {
+       "seat": "Gilmore",
+       "persons": 26323,
+       "pct": 15.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 2016,
+   "to": 2018,
+   "persons": 25359720,
+   "changed_seat": 2811089,
+   "changed_pct": 11.1,
+   "moved": 1790859,
+   "moved_pct": 7.1,
+   "moved_by_state": {
+    "ACT": 31.9,
+    "NSW": 0.0,
+    "NT": 4.1,
+    "QLD": 0.9,
+    "SA": 16.6,
+    "TAS": 5.9,
+    "VIC": 19.4,
+    "WA": 0.0
+   },
+   "by_state": {
+    "ACT": {
+     "persons": 456240,
+     "changed_pct": 49.9
+    },
+    "NSW": {
+     "persons": 8060616,
+     "changed_pct": 0.0
+    },
+    "NT": {
+     "persons": 231254,
+     "changed_pct": 4.1
+    },
+    "QLD": {
+     "persons": 5131859,
+     "changed_pct": 0.9
+    },
+    "SA": {
+     "persons": 1778152,
+     "changed_pct": 29.5
+    },
+    "TAS": {
+     "persons": 556177,
+     "changed_pct": 26.0
+    },
+    "VIC": {
+     "persons": 6494200,
+     "changed_pct": 28.6
+    },
+    "WA": {
+     "persons": 2651222,
+     "changed_pct": 0.0
+    }
+   },
+   "abolished": [
+    "Batman (VIC)",
+    "Denison (TAS)",
+    "McMillan (VIC)",
+    "Melbourne Ports (VIC)",
+    "Murray (VIC)",
+    "Port Adelaide (SA)",
+    "Wakefield (SA)"
+   ],
+   "created": [
+    "Bean (ACT)",
+    "Clark (TAS)",
+    "Cooper (VIC)",
+    "Fraser (VIC)",
+    "Macnamara (VIC)",
+    "Monash (VIC)",
+    "Nicholls (VIC)",
+    "Spence (SA)"
+   ],
+   "abolished_where": [
+    {
+     "seat": "Batman",
+     "state": "VIC",
+     "persons": 164704,
+     "parts": [
+      {
+       "seat": "Cooper",
+       "persons": 156857,
+       "pct": 95.2
+      },
+      {
+       "seat": "Scullin",
+       "persons": 6261,
+       "pct": 3.8
+      },
+      {
+       "seat": "Melbourne",
+       "persons": 1586,
+       "pct": 1.0
+      }
+     ]
+    },
+    {
+     "seat": "Denison",
+     "state": "TAS",
+     "persons": 111695,
+     "parts": [
+      {
+       "seat": "Clark",
+       "persons": 111695,
+       "pct": 100.0
+      }
+     ]
+    },
+    {
+     "seat": "McMillan",
+     "state": "VIC",
+     "persons": 191208,
+     "parts": [
+      {
+       "seat": "Monash",
+       "persons": 131102,
+       "pct": 68.6
+      },
+      {
+       "seat": "La Trobe",
+       "persons": 58593,
+       "pct": 30.6
+      },
+      {
+       "seat": "Gippsland",
+       "persons": 1513,
+       "pct": 0.8
+      }
+     ]
+    },
+    {
+     "seat": "Melbourne Ports",
+     "state": "VIC",
+     "persons": 168029,
+     "parts": [
+      {
+       "seat": "Macnamara",
+       "persons": 168029,
+       "pct": 100.0
+      }
+     ]
+    },
+    {
+     "seat": "Murray",
+     "state": "VIC",
+     "persons": 154219,
+     "parts": [
+      {
+       "seat": "Nicholls",
+       "persons": 141669,
+       "pct": 91.9
+      },
+      {
+       "seat": "Mallee",
+       "persons": 6527,
+       "pct": 4.2
+      },
+      {
+       "seat": "Indi",
+       "persons": 6023,
+       "pct": 3.9
+      }
+     ]
+    },
+    {
+     "seat": "Port Adelaide",
+     "state": "SA",
+     "persons": 176721,
+     "parts": [
+      {
+       "seat": "Hindmarsh",
+       "persons": 87540,
+       "pct": 49.5
+      },
+      {
+       "seat": "Spence",
+       "persons": 47119,
+       "pct": 26.7
+      },
+      {
+       "seat": "Adelaide",
+       "persons": 22997,
+       "pct": 13.0
+      },
+      {
+       "seat": "Makin",
+       "persons": 19065,
+       "pct": 10.8
+      }
+     ]
+    },
+    {
+     "seat": "Wakefield",
+     "state": "SA",
+     "persons": 183379,
+     "parts": [
+      {
+       "seat": "Spence",
+       "persons": 141074,
+       "pct": 76.9
+      },
+      {
+       "seat": "Grey",
+       "persons": 27054,
+       "pct": 14.8
+      },
+      {
+       "seat": "Barker",
+       "persons": 15251,
+       "pct": 8.3
+      }
+     ]
+    }
+   ],
+   "created_from": [
+    {
+     "seat": "Bean",
+     "state": "ACT",
+     "persons": 152586,
+     "parts": [
+      {
+       "seat": "Canberra",
+       "persons": 152586,
+       "pct": 100.0
+      }
+     ]
+    },
+    {
+     "seat": "Clark",
+     "state": "TAS",
+     "persons": 111695,
+     "parts": [
+      {
+       "seat": "Denison",
+       "persons": 111695,
+       "pct": 100.0
+      }
+     ]
+    },
+    {
+     "seat": "Cooper",
+     "state": "VIC",
+     "persons": 161317,
+     "parts": [
+      {
+       "seat": "Batman",
+       "persons": 156857,
+       "pct": 97.2
+      },
+      {
+       "seat": "Wills",
+       "persons": 4460,
+       "pct": 2.8
+      }
+     ]
+    },
+    {
+     "seat": "Fraser",
+     "state": "VIC",
+     "persons": 168199,
+     "parts": [
+      {
+       "seat": "Maribyrnong",
+       "persons": 62978,
+       "pct": 37.4
+      },
+      {
+       "seat": "Calwell",
+       "persons": 43162,
+       "pct": 25.7
+      },
+      {
+       "seat": "Gellibrand",
+       "persons": 35525,
+       "pct": 21.1
+      },
+      {
+       "seat": "Gorton",
+       "persons": 26534,
+       "pct": 15.8
+      }
+     ]
+    },
+    {
+     "seat": "Macnamara",
+     "state": "VIC",
+     "persons": 174736,
+     "parts": [
+      {
+       "seat": "Melbourne Ports",
+       "persons": 168029,
+       "pct": 96.2
+      },
+      {
+       "seat": "Higgins",
+       "persons": 6707,
+       "pct": 3.8
+      }
+     ]
+    },
+    {
+     "seat": "Monash",
+     "state": "VIC",
+     "persons": 164320,
+     "parts": [
+      {
+       "seat": "McMillan",
+       "persons": 131102,
+       "pct": 79.8
+      },
+      {
+       "seat": "Flinders",
+       "persons": 33212,
+       "pct": 20.2
+      }
+     ]
+    },
+    {
+     "seat": "Nicholls",
+     "state": "VIC",
+     "persons": 159392,
+     "parts": [
+      {
+       "seat": "Murray",
+       "persons": 141669,
+       "pct": 88.9
+      },
+      {
+       "seat": "McEwen",
+       "persons": 16408,
+       "pct": 10.3
+      },
+      {
+       "seat": "Indi",
+       "persons": 1315,
+       "pct": 0.8
+      }
+     ]
+    },
+    {
+     "seat": "Spence",
+     "state": "SA",
+     "persons": 188193,
+     "parts": [
+      {
+       "seat": "Wakefield",
+       "persons": 141074,
+       "pct": 75.0
+      },
+      {
+       "seat": "Port Adelaide",
+       "persons": 47119,
+       "pct": 25.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 2018,
+   "to": 2021,
+   "persons": 25365512,
+   "changed_seat": 1266807,
+   "changed_pct": 5.0,
+   "moved": 1185996,
+   "moved_pct": 4.7,
+   "moved_by_state": {
+    "ACT": 0.0,
+    "NSW": 0.1,
+    "NT": 0.0,
+    "QLD": 0.1,
+    "SA": 0.1,
+    "TAS": 0.0,
+    "VIC": 11.9,
+    "WA": 14.9
+   },
+   "by_state": {
+    "ACT": {
+     "persons": 456240,
+     "changed_pct": 0.0
+    },
+    "NSW": {
+     "persons": 8059035,
+     "changed_pct": 0.1
+    },
+    "NT": {
+     "persons": 231254,
+     "changed_pct": 0.0
+    },
+    "QLD": {
+     "persons": 5139776,
+     "changed_pct": 0.1
+    },
+    "SA": {
+     "persons": 1778152,
+     "changed_pct": 0.1
+    },
+    "TAS": {
+     "persons": 556177,
+     "changed_pct": 0.0
+    },
+    "VIC": {
+     "persons": 6493656,
+     "changed_pct": 11.9
+    },
+    "WA": {
+     "persons": 2651222,
+     "changed_pct": 17.9
+    }
+   },
+   "abolished": [
+    "Stirling (WA)"
+   ],
+   "created": [
+    "Hawke (VIC)"
+   ],
+   "abolished_where": [
+    {
+     "seat": "Stirling",
+     "state": "WA",
+     "persons": 159250,
+     "parts": [
+      {
+       "seat": "Cowan",
+       "persons": 80811,
+       "pct": 50.7
+      },
+      {
+       "seat": "Perth",
+       "persons": 42019,
+       "pct": 26.4
+      },
+      {
+       "seat": "Curtin",
+       "persons": 19210,
+       "pct": 12.1
+      },
+      {
+       "seat": "Moore",
+       "persons": 17210,
+       "pct": 10.8
+      }
+     ]
+    }
+   ],
+   "created_from": [
+    {
+     "seat": "Hawke",
+     "state": "VIC",
+     "persons": 166172,
+     "parts": [
+      {
+       "seat": "Gorton",
+       "persons": 94432,
+       "pct": 56.8
+      },
+      {
+       "seat": "McEwen",
+       "persons": 40494,
+       "pct": 24.4
+      },
+      {
+       "seat": "Ballarat",
+       "persons": 31246,
+       "pct": 18.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 2021,
+   "to": 2024,
+   "persons": 25368543,
+   "changed_seat": 2007772,
+   "changed_pct": 7.9,
+   "moved": 1893815,
+   "moved_pct": 7.5,
+   "moved_by_state": {
+    "ACT": 0.0,
+    "NSW": 12.6,
+    "NT": 0.0,
+    "QLD": 0.0,
+    "SA": 0.0,
+    "TAS": 0.0,
+    "VIC": 7.9,
+    "WA": 13.8
+   },
+   "by_state": {
+    "ACT": {
+     "persons": 456240,
+     "changed_pct": 0.0
+    },
+    "NSW": {
+     "persons": 8060616,
+     "changed_pct": 13.4
+    },
+    "NT": {
+     "persons": 231254,
+     "changed_pct": 0.0
+    },
+    "QLD": {
+     "persons": 5141375,
+     "changed_pct": 0.0
+    },
+    "SA": {
+     "persons": 1778152,
+     "changed_pct": 0.0
+    },
+    "TAS": {
+     "persons": 556177,
+     "changed_pct": 0.0
+    },
+    "VIC": {
+     "persons": 6493507,
+     "changed_pct": 8.7
+    },
+    "WA": {
+     "persons": 2651222,
+     "changed_pct": 13.8
+    }
+   },
+   "abolished": [
+    "Higgins (VIC)",
+    "North Sydney (NSW)"
+   ],
+   "created": [
+    "Bullwinkel (WA)"
+   ],
+   "abolished_where": [
+    {
+     "seat": "Higgins",
+     "state": "VIC",
+     "persons": 155002,
+     "parts": [
+      {
+       "seat": "Chisholm",
+       "persons": 52021,
+       "pct": 33.6
+      },
+      {
+       "seat": "Kooyong",
+       "persons": 38893,
+       "pct": 25.1
+      },
+      {
+       "seat": "Hotham",
+       "persons": 29857,
+       "pct": 19.3
+      },
+      {
+       "seat": "Melbourne",
+       "persons": 27524,
+       "pct": 17.8
+      },
+      {
+       "seat": "Macnamara",
+       "persons": 6707,
+       "pct": 4.3
+      }
+     ]
+    },
+    {
+     "seat": "North Sydney",
+     "state": "NSW",
+     "persons": 167595,
+     "parts": [
+      {
+       "seat": "Bennelong",
+       "persons": 61936,
+       "pct": 37.0
+      },
+      {
+       "seat": "Bradfield",
+       "persons": 53131,
+       "pct": 31.7
+      },
+      {
+       "seat": "Warringah",
+       "persons": 52528,
+       "pct": 31.3
+      }
+     ]
+    }
+   ],
+   "created_from": [
+    {
+     "seat": "Bullwinkel",
+     "state": "WA",
+     "persons": 158029,
+     "parts": [
+      {
+       "seat": "Hasluck",
+       "persons": 75147,
+       "pct": 47.6
+      },
+      {
+       "seat": "Swan",
+       "persons": 36837,
+       "pct": 23.3
+      },
+      {
+       "seat": "Durack",
+       "persons": 19431,
+       "pct": 12.3
+      },
+      {
+       "seat": "Canning",
+       "persons": 14563,
+       "pct": 9.2
+      },
+      {
+       "seat": "Burt",
+       "persons": 10361,
+       "pct": 6.6
+      },
+      {
+       "seat": "O'Connor",
+       "persons": 1690,
+       "pct": 1.1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sets": {
+  "2011": 150,
+  "2016": 150,
+  "2018": 151,
+  "2021": 151,
+  "2024": 150
+ }
+}
